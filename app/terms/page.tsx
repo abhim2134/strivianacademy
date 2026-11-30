@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Terms of use for amullapudi.com and its free skills.",
 };
 
-const LAST_UPDATED = "November 12, 2026";
+const LAST_UPDATED = "November 29, 2026";
 
 export default function TermsPage() {
   return (
@@ -121,7 +121,9 @@ export default function TermsPage() {
               To the maximum extent allowed by law, we are not liable
               for any indirect, incidental, consequential, special, or punitive
               damages arising out of or related to the Site or the skills. Our
-              total aggregate liability for any claim is limited to USD $50.
+              total aggregate liability for any claim is limited to the
+              amount, if any, you paid us for the skill or material the claim
+              relates to.
             </Section>
 
             <Section n="08" title="changes">
