@@ -98,7 +98,7 @@ function renderUserEmail(skill: Skill, dlUrl: string, unsubUrl: string) {
 
     <div style="border:1px solid rgba(244,241,234,0.08);border-radius:12px;padding:18px 20px;margin:24px 0 0 0">
       <p style="margin:0 0 4px 0;font-weight:600">The next free skill drops on my socials first</p>
-      <p style="margin:0 0 14px 0;color:#9a9691;font-size:13px;line-height:1.6">Follow <strong style="color:#f4f1ea">${HANDLE}</strong> so you catch it.</p>
+      <p style="margin:0 0 14px 0;color:#9a9691;font-size:13px;line-height:1.6">Follow me so you catch it.</p>
       ${SOCIALS.map(
         (s) =>
           `<a href="${s.href}" style="display:inline-block;border:1px solid rgba(244,241,234,0.2);color:#f4f1ea;text-decoration:none;font-size:13px;font-weight:600;padding:9px 14px;border-radius:6px;margin:0 8px 8px 0">${s.label}</a>`,

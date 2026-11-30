@@ -234,8 +234,8 @@ export default function UnlockModal({
                     lineHeight: 1.5,
                   }}
                 >
-                  The next free skill drops on my socials first. Follow{" "}
-                  <span className="sx-mono">@abhibuilds1</span> so you catch it.
+                  The next free skill drops on my socials first. Follow me so
+                  you catch it.
                 </p>
                 <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                   {SOCIALS.map((s) => (
