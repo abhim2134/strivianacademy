@@ -3,6 +3,7 @@ import { Resend } from "resend";
 import { getSkill, installPrompt, type Skill } from "@/lib/skills";
 import { addContactToAudience } from "@/lib/audience";
 import { downloadUrl, unsubscribeUrl } from "@/lib/unsubscribe";
+import { SOCIALS } from "@/lib/socials";
 
 export const runtime = "nodejs";
 
@@ -95,9 +96,14 @@ function renderUserEmail(skill: Skill, dlUrl: string, unsubUrl: string) {
       <p style="margin:12px 0 0 0;color:#9a9691;font-size:13px;line-height:1.6">Claude unzips it, installs the skill and runs it. It checks your computer first and asks before installing anything.</p>
     </div>
 
-    <p style="margin:24px 0 0 0;color:#9a9691;font-size:13px;line-height:1.6">
-      More free skills coming. Follow <strong style="color:#f4f1ea">${HANDLE}</strong> on YouTube, Instagram and TikTok.
-    </p>
+    <div style="border:1px solid rgba(244,241,234,0.08);border-radius:12px;padding:18px 20px;margin:24px 0 0 0">
+      <p style="margin:0 0 4px 0;font-weight:600">The next free skill drops on my socials first</p>
+      <p style="margin:0 0 14px 0;color:#9a9691;font-size:13px;line-height:1.6">Follow <strong style="color:#f4f1ea">${HANDLE}</strong> so you catch it.</p>
+      ${SOCIALS.map(
+        (s) =>
+          `<a href="${s.href}" style="display:inline-block;border:1px solid rgba(244,241,234,0.2);color:#f4f1ea;text-decoration:none;font-size:13px;font-weight:600;padding:9px 14px;border-radius:6px;margin:0 8px 8px 0">${s.label}</a>`,
+      ).join("")}
+    </div>
 
     <hr style="border:none;border-top:1px solid rgba(244,241,234,0.08);margin:32px 0 16px 0" />
     <p style="margin:0;color:#6e6a64;font-size:11px;line-height:1.6">

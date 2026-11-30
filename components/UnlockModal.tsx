@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { installPrompt, type Skill } from "@/lib/skills";
+import { SOCIALS } from "@/lib/socials";
 
 type State =
   | { kind: "form" }
@@ -216,6 +217,47 @@ export default function UnlockModal({
                   Claude unzips it, installs the skill and runs it. It checks
                   your computer first and asks before installing anything.
                 </p>
+              </div>
+
+              <div
+                style={{
+                  marginTop: 14,
+                  border: "1px solid var(--line)",
+                  padding: "14px 18px",
+                }}
+              >
+                <p
+                  style={{
+                    margin: "0 0 10px",
+                    color: "var(--ink)",
+                    fontSize: 14,
+                    lineHeight: 1.5,
+                  }}
+                >
+                  The next free skill drops on my socials first. Follow{" "}
+                  <span className="sx-mono">@abhibuilds1</span> so you catch it.
+                </p>
+                <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                  {SOCIALS.map((s) => (
+                    <a
+                      key={s.label}
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="sx-mono"
+                      style={{
+                        border: "1px solid var(--line-strong)",
+                        color: "var(--ink)",
+                        padding: "8px 12px",
+                        fontSize: 12,
+                        letterSpacing: "0.06em",
+                        textDecoration: "none",
+                      }}
+                    >
+                      {s.label} →
+                    </a>
+                  ))}
+                </div>
               </div>
 
               <p className="sx-modal-foot">
